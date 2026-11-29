@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Virtual AVIRIS-NG imagery with physics-informed GANs | Sachin Giri</title>
-<meta name="description" content="Hyperspectral flight missions are expensive. We synthesize AVIRIS-NG-like imagery from RGB: a GAN predicts per-pixel abundances of 75 materials from the USGS spectral library, and a linear mixing model with sensor-calibrated noise rebuilds the spectra.">
-<meta property="og:title" content="Virtual AVIRIS-NG imagery with physics-informed GANs | Sachin Giri">
-<meta property="og:description" content="Hyperspectral flight missions are expensive. We synthesize AVIRIS-NG-like imagery from RGB: a GAN predicts per-pixel abundances of 75 materials from the USGS spectral library, and a linear mixing model with sensor-calibrated noise rebuilds the spectra.">
+<title>Simulating NASA hyperspectral images from ordinary photos | Sachin Giri</title>
+<meta name="description" content="Flying NASA&#x27;s AVIRIS-NG hyperspectral instrument is expensive, so new data is rare. We built an AI model, a generative adversarial network (GAN), that creates realistic AVIRIS-NG-like images from ordinary color photos.">
+<meta property="og:title" content="Simulating NASA hyperspectral images from ordinary photos | Sachin Giri">
+<meta property="og:description" content="Flying NASA&#x27;s AVIRIS-NG hyperspectral instrument is expensive, so new data is rare. We built an AI model, a generative adversarial network (GAN), that creates realistic AVIRIS-NG-like images from ordinary color photos.">
 <link rel="icon" href="../assets/profile.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,7 +19,8 @@
 <main class="wrap">
 <a class="back" href="../index.html">← All projects</a>
 <article class="project">
-  <h1>AVIRIS-NG-like Smart Virtual Remote Sensing via Spectra-Aware Physics Informed GANs</h1>
+  <h1>Simulating NASA hyperspectral images from ordinary photos</h1>
+  <p class="paper-title">AVIRIS-NG-like Smart Virtual Remote Sensing via Spectra-Aware Physics Informed GANs</p>
   <p class="meta"><b>Sachin Giri</b>, Rafal Krzysiak, Derek Hollenbeck, YangQuan Chen<br>ASME International Design Engineering Technical Conferences (IDETC-CIE), 2025</p><p class="award">Best Paper Award in Applications</p>
   <nav class="buttons">
     <a href="https://doi.org/10.1115/DETC2025-168671">Paper</a>
@@ -27,17 +28,11 @@
     <a href="https://huggingface.co/girisachin248/aviris-ng-virtual-replica">Model</a>
     <a href="https://doi.org/10.5061/dryad.msbcc2gbt">Data</a>
   </nav>
-  <figure><img src="../assets/projects/aviris-replica.jpg" alt="Virtual AVIRIS-NG imagery with physics-informed GANs"><figcaption>Top: real AVIRIS-NG tiles. Bottom: tiles synthesized from RGB alone.</figcaption></figure>
+  <figure><img src="../assets/projects/aviris-replica.jpg" alt="Simulating NASA hyperspectral images from ordinary photos"><figcaption>Top: real AVIRIS-NG images. Bottom: images our model created from ordinary color photos alone.</figcaption></figure>
   <h2>Overview</h2>
-  <p>Hyperspectral flight missions are expensive. We synthesize AVIRIS-NG-like imagery from RGB: a GAN predicts per-pixel abundances of 75 materials from the USGS spectral library, and a linear mixing model with sensor-calibrated noise rebuilds the spectra.</p>
-  <p>A matched-filter loss keeps key targets, including methane, detectable in the synthetic images. The lightweight 8-band dataset is released openly.</p>
-  <h2>Key results</h2>
-  <div class="result">
-    <div><b>0.955</b><span>FSIM</span></div>
-    <div><b>37.4 dB</b><span>MPSNR</span></div>
-    <div><b>0.466</b><span>spectral angle (SAM)</span></div>
-  </div>
-  <figure><img src="../assets/projects/aviris-arch.jpg" alt="" loading="lazy"><figcaption>RGB → abundance map → mixed with USGS spectral signatures → judged by spatial and spectral discriminators.</figcaption></figure>
+  <p>Flying NASA&#x27;s AVIRIS-NG hyperspectral instrument is expensive, so new data is rare. We built an AI model, a generative adversarial network (GAN), that creates realistic AVIRIS-NG-like images from ordinary color photos.</p>
+  <p>Each pixel is built from real material measurements in the US Geological Survey library, so the images stay physically realistic and methane stays detectable. We also released the small dataset we built so that others can use it.</p>
+  <figure><img src="../assets/projects/aviris-arch.jpg" alt="" loading="lazy"><figcaption>How it works: from a color photo, the model estimates which materials are in each pixel, then rebuilds the full spectrum from real material measurements.</figcaption></figure>
   <figure class="photos photos-2"><div><img src="../assets/projects/present-asme.jpg" alt="" loading="lazy"><figcaption>Presenting at ASME IDETC-CIE 2025, Anaheim, California.</figcaption></div><div><img src="../assets/projects/mesa-best-paper.jpg" alt="" loading="lazy"><figcaption>Announced as the 2025 MESA Best Paper in Applications by the ASME Design Engineering Division.</figcaption></div></figure>
   <h2>Cite</h2>
   <pre>@inproceedings{giri2025aviris,

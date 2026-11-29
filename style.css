@@ -229,3 +229,4 @@ h2::before { content: ""; width: 18px; height: 2px; border-radius: 2px; backgrou
   .js .reveal { opacity: 1; transform: none; transition: none; }
   .card .thumb, .card .thumb img, .portrait, .feature img, .result div { transition: none; }
 }
+.paper-title { font-size: 1rem; font-style: italic; color: var(--muted); margin-top: 8px; line-height: 1.45; }

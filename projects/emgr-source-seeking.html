@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Which information metric is best for mobile source seeking? | Sachin Giri</title>
-<meta name="description" content="We connect three information metrics, the Cramér–Rao lower bound, the Fisher information matrix and the empirical observability Gramian, and use each to plan the path of a single mobile sensor that localizes a source by maximum likelihood.">
-<meta property="og:title" content="Which information metric is best for mobile source seeking? | Sachin Giri">
-<meta property="og:description" content="We connect three information metrics, the Cramér–Rao lower bound, the Fisher information matrix and the empirical observability Gramian, and use each to plan the path of a single mobile sensor that localizes a source by maximum likelihood.">
+<title>Which measure of information best guides a robot to a gas source? | Sachin Giri</title>
+<meta name="description" content="A robot searching for a gas source must keep deciding where to measure next. We compared three mathematical ways of scoring how much a measurement will teach it about where the source is.">
+<meta property="og:title" content="Which measure of information best guides a robot to a gas source? | Sachin Giri">
+<meta property="og:description" content="A robot searching for a gas source must keep deciding where to measure next. We compared three mathematical ways of scoring how much a measurement will teach it about where the source is.">
 <link rel="icon" href="../assets/profile.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,23 +19,18 @@
 <main class="wrap">
 <a class="back" href="../index.html">← All projects</a>
 <article class="project">
-  <h1>Which information metric is the best, CRLB, FIM or EMGR for optimal mobile sensing of a diffusing source?</h1>
+  <h1>Which measure of information best guides a robot to a gas source?</h1>
+  <p class="paper-title">Which information metric is the best, CRLB, FIM or EMGR for optimal mobile sensing of a diffusing source?</p>
   <p class="meta"><b>Sachin Giri</b>, Derek Hollenbeck, YangQuan Chen<br>American Control Conference (ACC), 2025</p>
   <nav class="buttons">
     <a href="https://doi.org/10.23919/ACC63710.2025.11107839">Paper</a>
     <a href="https://github.com/sachingirime/emgr-source-seeking">Code</a>
   </nav>
-  <figure class="row"><img src="../assets/projects/anim_crlb.gif" alt="" loading="lazy"><img src="../assets/projects/anim_fim.gif" alt="" loading="lazy"><img src="../assets/projects/anim_emgr.gif" alt="" loading="lazy"><figcaption>One mobile sensor searching for a diffusing source, guided by CRLB, FIM and EMGR (left to right).</figcaption></figure>
+  <figure class="row"><img src="../assets/projects/anim_crlb.gif" alt="" loading="lazy"><img src="../assets/projects/anim_fim.gif" alt="" loading="lazy"><img src="../assets/projects/anim_emgr.gif" alt="" loading="lazy"><figcaption>A mobile sensor searching for a gas source, guided by each of the three methods (left to right). The third one, EMGR, reaches the source fastest.</figcaption></figure>
   <h2>Overview</h2>
-  <p>We connect three information metrics, the Cramér–Rao lower bound, the Fisher information matrix and the empirical observability Gramian, and use each to plan the path of a single mobile sensor that localizes a source by maximum likelihood.</p>
-  <p>EMGR needs only forward simulations of the model, not gradients, and it was the most reliable of the three. It became the basis of our UGV and drone work.</p>
-  <h2>Key results</h2>
-  <div class="result">
-    <div><b>100%</b><span>convergence with EMGR (FIM 42%, CRLB 0%)</span></div>
-    <div><b>1.51</b><span>path length / straight line (FIM 2.35)</span></div>
-    <div><b>379 m</b><span>distance travelled (CRLB 900 m)</span></div>
-  </div>
-  <figure><img src="../assets/projects/emgr-results.jpg" alt="" loading="lazy"><figcaption>Single-run comparison: EMGR is fastest, travels least and ends closest to the source.</figcaption></figure>
+  <p>A robot searching for a gas source must keep deciding where to measure next. We compared three mathematical ways of scoring how much a measurement will teach it about where the source is.</p>
+  <p>The observability-based method (EMGR) found the source in every simulated trial, took shorter paths, and needs only a simulation of how the gas spreads rather than complex formulas. It became the foundation for our robot and drone work.</p>
+  <figure><img src="../assets/projects/emgr-results.jpg" alt="" loading="lazy"><figcaption>Comparing the three methods on time, distance traveled and how close they end up to the source.</figcaption></figure>
   <figure class="photos photos-1"><div><img src="../assets/projects/present-acc.jpg" alt="" loading="lazy"><figcaption>Presenting at the 2025 American Control Conference, Denver.</figcaption></div></figure>
   <h2>Cite</h2>
   <pre>@inproceedings{giri2025information,

@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Physics-informed diffusion with agentic AI for hyperspectral synthesis | Sachin Giri</title>
-<meta name="description" content="This builds on our AVIRIS-NG virtual-replica work and replaces the GAN with conditional diffusion. From an ordinary RGB image, the model synthesizes AVIRIS-NG-like shortwave-infrared (SWIR) bands, the bands where methane absorbs.">
-<meta property="og:title" content="Physics-informed diffusion with agentic AI for hyperspectral synthesis | Sachin Giri">
-<meta property="og:description" content="This builds on our AVIRIS-NG virtual-replica work and replaces the GAN with conditional diffusion. From an ordinary RGB image, the model synthesizes AVIRIS-NG-like shortwave-infrared (SWIR) bands, the bands where methane absorbs.">
+<title>Generating hyperspectral images from ordinary photos with AI agents | Sachin Giri</title>
+<meta name="description" content="Hyperspectral cameras see far beyond the colors our eyes can, which makes methane visible, but they are expensive to fly. This project builds on our earlier work to generate realistic hyperspectral images from ordinary color photos.">
+<meta property="og:title" content="Generating hyperspectral images from ordinary photos with AI agents | Sachin Giri">
+<meta property="og:description" content="Hyperspectral cameras see far beyond the colors our eyes can, which makes methane visible, but they are expensive to fly. This project builds on our earlier work to generate realistic hyperspectral images from ordinary color photos.">
 <link rel="icon" href="../assets/profile.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,25 +19,20 @@
 <main class="wrap">
 <a class="back" href="../index.html">← All projects</a>
 <article class="project">
-  <h1>Spectra-Aware Physics-Informed Diffusion for Realistic Hyperspectral Remote Sensing Generation</h1>
+  <h1>Generating hyperspectral images from ordinary photos with AI agents</h1>
+  <p class="paper-title">Spectra-Aware Physics-Informed Diffusion for Realistic Hyperspectral Remote Sensing Generation</p>
   <p class="meta"><b>Sachin Giri</b>, Wan Du<br>Poster, 2026</p>
   <nav class="buttons">
     <a href="../assets/projects/diffusion-poster.jpg">Poster</a>
     <a href="aviris-ng-replica.html">Earlier GAN version</a>
   </nav>
-  <figure><img src="../assets/projects/diffusion-framework.jpg" alt="Physics-informed diffusion with agentic AI for hyperspectral synthesis"><figcaption>An agentic AI step selects scene-specific endmembers from the USGS library, while a conditional diffusion U-Net predicts abundance maps from RGB. Their product is the synthetic SWIR image.</figcaption></figure>
+  <figure><img src="../assets/projects/diffusion-framework.jpg" alt="Generating hyperspectral images from ordinary photos with AI agents"><figcaption>How it works: an AI agent picks the materials likely present in the scene, a diffusion model estimates how much of each is in every pixel, and together they produce the hyperspectral image.</figcaption></figure>
   <h2>Overview</h2>
-  <p>This builds on our AVIRIS-NG virtual-replica work and replaces the GAN with conditional diffusion. From an ordinary RGB image, the model synthesizes AVIRIS-NG-like shortwave-infrared (SWIR) bands, the bands where methane absorbs.</p>
-  <p>Each pixel is built as a non-negative mix of real material spectra from the USGS library, so the output stays physically valid. An agentic AI workflow analyzes the scene and picks which of the 75 materials to use.</p>
-  <h2>Key results</h2>
-  <div class="result">
-    <div><b>0.049</b><span>spectral angle (GAN: 0.053)</span></div>
-    <div><b>0.86</b><span>band correlation (GAN: 0.81)</span></div>
-    <div><b>0%</b><span>negative reflectance (unconstrained diffusion: 6.6%)</span></div>
-  </div>
-  <figure><img src="../assets/projects/diffusion-selection.jpg" alt="" loading="lazy"><figcaption>Agentic scene-aware selection: the 20 USGS endmembers the agent kept for this scene, grouped by material class.</figcaption></figure>
-  <figure><img src="../assets/projects/diffusion-results.jpg" alt="" loading="lazy"><figcaption>Held-out tiles from an unseen acquisition date. Top: real AVIRIS-NG SWIR composites (2350/2310/2109 nm). Bottom: diffusion outputs from RGB alone.</figcaption></figure>
-  <figure><img src="../assets/projects/diffusion-spectral.jpg" alt="" loading="lazy"><figcaption>Spectral fidelity: the synthesized mean spectrum follows AVIRIS-NG across all bands, and pixel values agree along the identity line.</figcaption></figure>
+  <p>Hyperspectral cameras see far beyond the colors our eyes can, which makes methane visible, but they are expensive to fly. This project builds on our earlier work to generate realistic hyperspectral images from ordinary color photos.</p>
+  <p>A diffusion model, the same kind of AI behind modern image generators, creates the image. Before that, an AI agent looks at the scene and picks which real materials, out of 75 in a reference library, are likely present. Every pixel is built from real material measurements, so the result stays physically realistic.</p>
+  <figure><img src="../assets/projects/diffusion-selection.jpg" alt="" loading="lazy"><figcaption>The 20 materials the AI agent chose for this scene, grouped into man-made, organic, mineral and vegetation.</figcaption></figure>
+  <figure><img src="../assets/projects/diffusion-results.jpg" alt="" loading="lazy"><figcaption>Top: real hyperspectral images from a flight the model never saw. Bottom: the model&#x27;s version, created from ordinary color photos alone.</figcaption></figure>
+  <figure><img src="../assets/projects/diffusion-spectral.jpg" alt="" loading="lazy"><figcaption>The generated images closely match the real ones across all the colors of light measured.</figcaption></figure>
 
 
 </article>

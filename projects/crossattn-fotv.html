@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Multi-modal methane detection with cross-attention fusion | Sachin Giri</title>
-<meta name="description" content="We fuse airborne hyperspectral AVIRIS-NG with WorldView-3 satellite imagery through bi-directional cross-attention, so each sensor covers the other&#x27;s blind spots.">
-<meta property="og:title" content="Multi-modal methane detection with cross-attention fusion | Sachin Giri">
-<meta property="og:description" content="We fuse airborne hyperspectral AVIRIS-NG with WorldView-3 satellite imagery through bi-directional cross-attention, so each sensor covers the other&#x27;s blind spots.">
+<title>Combining airborne and satellite images to detect and measure methane | Sachin Giri</title>
+<meta name="description" content="Airborne hyperspectral images are good at spotting methane, while satellite images show the ground in sharp detail. Each one alone misses part of the picture.">
+<meta property="og:title" content="Combining airborne and satellite images to detect and measure methane | Sachin Giri">
+<meta property="og:description" content="Airborne hyperspectral images are good at spotting methane, while satellite images show the ground in sharp detail. Each one alone misses part of the picture.">
 <link rel="icon" href="../assets/profile.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,7 +19,8 @@
 <main class="wrap">
 <a class="back" href="../index.html">← All projects</a>
 <article class="project">
-  <h1>Multi-Modal Methane Detection and Quantification via Cross-attention Fusion and Physics-Informed Fractional-Order Adversarial Learning</h1>
+  <h1>Combining airborne and satellite images to detect and measure methane</h1>
+  <p class="paper-title">Multi-Modal Methane Detection and Quantification via Cross-attention Fusion and Physics-Informed Fractional-Order Adversarial Learning</p>
   <p class="meta"><b>Sachin Giri</b>, YangQuan Chen<br>23rd IFAC World Congress, 2026</p>
   <nav class="buttons">
     <a href="https://skoge.folk.ntnu.no/prost/proceedings/ifac2026_IFACWC26_preprints/files/3155.pdf">Paper</a>
@@ -27,17 +28,11 @@
     <a href="https://huggingface.co/girisachin248/methane-crossattn-fotv">Model</a>
     <a href="https://colab.research.google.com/drive/1-SZ2-53LfJfedA0llUpzET4QVIcKc1zn?usp=sharing">Colab</a>
   </nav>
-  <figure><img src="../assets/projects/crossattn-fotv.jpg" alt="Multi-modal methane detection with cross-attention fusion"><figcaption>Parallel convolutional-transformer encoders for AVIRIS-NG and WorldView-3, fused by bi-directional cross-attention.</figcaption></figure>
+  <figure><img src="../assets/projects/crossattn-fotv.jpg" alt="Combining airborne and satellite images to detect and measure methane"><figcaption>How it works: the airborne and satellite images are processed side by side and combined, so each one helps interpret the other.</figcaption></figure>
   <h2>Overview</h2>
-  <p>We fuse airborne hyperspectral AVIRIS-NG with WorldView-3 satellite imagery through bi-directional cross-attention, so each sensor covers the other&#x27;s blind spots.</p>
-  <p>Radiative-transfer constraints and a fractional-order total variation regularizer keep the methane maps physically consistent, and the resulting masks feed an Integrated Mass Enhancement estimate of the emission rate.</p>
-  <h2>Key results</h2>
-  <div class="result">
-    <div><b>3.4%</b><span>tile false-positive rate (vs 11.4% single-modal)</span></div>
-    <div><b>76.7%</b><span>AUPRC (vs 62.4%)</span></div>
-    <div><b>98.3%</b><span>F1 on strong plumes</span></div>
-  </div>
-  <figure><img src="../assets/projects/crossattn-ime.jpg" alt="" loading="lazy"><figcaption>Emission rates from the model&#x27;s plume masks with ERA5 winds, compared with independent STARCOP estimates.</figcaption></figure>
+  <p>Airborne hyperspectral images are good at spotting methane, while satellite images show the ground in sharp detail. Each one alone misses part of the picture.</p>
+  <p>We built an AI model that looks at both images together, letting each help interpret the other, with physics rules that keep the results realistic. It then combines the detected plume with wind data to estimate how much methane is leaking per hour.</p>
+  <figure><img src="../assets/projects/crossattn-ime.jpg" alt="" loading="lazy"><figcaption>Estimating how much methane a plume releases by combining the detected plume with wind data.</figcaption></figure>
   <figure class="photos photos-2"><div><img src="../assets/projects/present-ifac.jpg" alt="" loading="lazy"><figcaption>Presenting at the 23rd IFAC World Congress, Busan, Korea.</figcaption></div><div><img src="../assets/projects/present-ifac-group.jpg" alt="" loading="lazy"><figcaption>At the IFAC World Congress 2026 workshop “Advanced Topics in PID Control System Design, Automatic Tuning and Applications”, held in memory of my advisor, Professor YangQuan Chen.</figcaption></div></figure>
   <h2>Cite</h2>
   <pre>@inproceedings{giri2026crossattn,
