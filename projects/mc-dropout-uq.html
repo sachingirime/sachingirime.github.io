@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Methane detection that knows when it is unsure | Sachin Giri</title>
-<meta name="description" content="An AI detector is only useful if you know when to trust it. This work makes our methane detector report how confident it is in each prediction.">
-<meta property="og:title" content="Methane detection that knows when it is unsure | Sachin Giri">
-<meta property="og:description" content="An AI detector is only useful if you know when to trust it. This work makes our methane detector report how confident it is in each prediction.">
+<title>Uncertainty-aware methane plume segmentation with MC dropout | Sachin Giri</title>
+<meta name="description" content="A methane detector is only useful if you know when to trust it. We turn the multi-modal model into a Bayesian one with Monte Carlo dropout and split its uncertainty into aleatoric (noise in the data) and epistemic (gaps in the model&#x27;s knowledge).">
+<meta property="og:title" content="Uncertainty-aware methane plume segmentation with MC dropout | Sachin Giri">
+<meta property="og:description" content="A methane detector is only useful if you know when to trust it. We turn the multi-modal model into a Bayesian one with Monte Carlo dropout and split its uncertainty into aleatoric (noise in the data) and epistemic (gaps in the model&#x27;s knowledge).">
 <link rel="icon" href="../assets/profile.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,8 +19,7 @@
 <main class="wrap">
 <a class="back" href="../index.html">← All projects</a>
 <article class="project">
-  <h1>Methane detection that knows when it is unsure</h1>
-  <p class="paper-title">Beyond Accuracy: A Monte Carlo Dropout Framework for Decomposing Predictive Uncertainty in Multi-Modal Methane Plume Segmentation</p>
+  <h1>Beyond Accuracy: A Monte Carlo Dropout Framework for Decomposing Predictive Uncertainty in Multi-Modal Methane Plume Segmentation</h1>
   <p class="meta"><b>Sachin Giri</b>, YangQuan Chen<br>IEEE International Geoscience and Remote Sensing Symposium (IGARSS), 2026</p><p class="award">Mikio Takagi Student Prize</p>
   <nav class="buttons">
     <a href="https://doi.org/10.1109/IGARSS60577.2026.11730678">Paper</a>
@@ -28,10 +27,10 @@
     <a href="https://huggingface.co/girisachin248/methane-mc-dropout-uq">Model</a>
     <a href="https://colab.research.google.com/drive/1cKmxbpOJteIUZGVqfd_Q12edce_SR5n5?usp=sharing">Colab</a>
   </nav>
-  <figure><img src="../assets/projects/mc-dropout-uq.jpg" alt="Methane detection that knows when it is unsure"><figcaption>On a real plume, the detection is kept because the model is confident about it.</figcaption></figure>
+  <figure><img src="../assets/projects/mc-dropout-uq.jpg" alt="Uncertainty-aware methane plume segmentation with MC dropout"><figcaption>Hybrid gating on a true plume: predictions are kept where epistemic uncertainty is low.</figcaption></figure>
   <h2>Overview</h2>
-  <p>An AI detector is only useful if you know when to trust it. This work makes our methane detector report how confident it is in each prediction.</p>
-  <p>It separates two kinds of doubt: noise in the image itself, and situations the model has never seen before. When the model is unsure in the second way, the prediction is set aside. This removes false alarms (“ghost plumes”) while keeping the real leaks.</p>
+  <p>A methane detector is only useful if you know when to trust it. We turn the multi-modal model into a Bayesian one with Monte Carlo dropout and split its uncertainty into aleatoric (noise in the data) and epistemic (gaps in the model&#x27;s knowledge).</p>
+  <p>A hybrid gate uses the epistemic uncertainty to reject &quot;ghost plumes&quot;, cutting false alarms while keeping real detections.</p>
   <figure><img src="../assets/projects/takagi-prize.jpg" alt="" loading="lazy"><figcaption>Receiving the 2026 IEEE GRSS Mikio Takagi Student Prize (first place, Student Paper Competition) at IGARSS 2026, Washington D.C.</figcaption></figure>
   <figure><img src="../assets/projects/igarss-finalists.jpg" alt="" loading="lazy"><figcaption>Selected as one of ten finalists for the IGARSS 2026 Student Prize Paper Award.</figcaption></figure>
   <figure class="photos photos-2"><div><img src="../assets/projects/present-igarss.jpg" alt="" loading="lazy"><figcaption>Presenting at IEEE IGARSS 2026, Washington D.C.</figcaption></div><div><img src="../assets/projects/takagi-certificate.jpg" alt="" loading="lazy"><figcaption>The 2026 IEEE Mikio Takagi Student Prize certificate.</figcaption></div></figure>
