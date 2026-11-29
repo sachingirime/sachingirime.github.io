@@ -14,6 +14,10 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body id="top">
+<div class="topnav"><div class="wrap topnav-inner">
+  <a class="topnav-name" href="#top">Sachin Giri</a>
+  <nav><a href="#research">Research</a><a href="#projects">Projects</a><a href="#honors">Honors</a><a href="#contact">Contact</a><a class="topnav-ask" href="#" data-ask-open>Ask AI</a></nav>
+</div></div>
 <main class="wrap">
   <header class="intro">
     <div class="intro-text">
@@ -39,12 +43,23 @@
           <span>Physics-informed ML</span><span>Navigation &amp; control</span><span>Safe RL</span><span>Uncertainty quantification</span><span>Hyperspectral imaging</span><span>ROS 2</span>
         </div>
         <p class="closing">I enjoy mathematics, problem solving and critical analysis. <a href="mailto:girisachin348@gmail.com">Reach out</a> if you think we can create impactful projects together.</p>
+        <div class="ask-cta">
+          <form class="ask-inline" id="ask-inline">
+            <input maxlength="600" placeholder="Ask my AI assistant about my research, projects or awards…" aria-label="Ask a question">
+            <button>Ask</button>
+          </form>
+          <div class="ask-chips">
+            <a href="#" data-ask="What is PHANTOM?">What is PHANTOM?</a>
+            <a href="#" data-ask="What robotics and control work has Sachin done?">Robotics experience</a>
+            <a href="#" data-ask="What awards has Sachin won?">Awards</a>
+          </div>
+        </div>
       </div>
     </div>
     <img class="portrait" src="assets/portrait.jpg" alt="Sachin Giri at IEEE IGARSS 2026">
   </header>
 
-  <h2>Honors</h2>
+  <h2 id="honors">Honors</h2>
   <ul class="honors">
     <li><span><b><a href="https://www.grss-ieee.org/resources/awards/ieee-grss-mikio-takagi-student-prize/">Mikio Takagi Student Prize</a></b>, 1st place, Student Paper Competition, IEEE GRSS / IGARSS</span><span>2026</span></li>
     <li><span><b><a href="https://citris-uc.org/research/aviation/2025-2026-citris-aviation-prize/">CITRIS Aviation Prize</a></b>, graduate member</span><span>2026</span></li>
@@ -52,7 +67,7 @@
     <li><span><b>Best Paper Award in Applications</b>, ASME IDETC-CIE (MESA)</span><span>2025</span></li>
   </ul>
 
-  <h2>Current research</h2>
+  <h2 id="research">Current research</h2>
   <section>
     <div class="feature">
       <img src="assets/current/uav.jpg" alt="Gas-sensing UAV">
@@ -69,7 +84,7 @@
     </div>
   </section>
 
-  <h2>Research &amp; projects</h2>
+  <h2 id="projects">Research &amp; projects</h2>
   <section class="pubs">
     <div class="pub">
       <a class="pub-thumb" href="projects/phantom.html"><img src="assets/pubs/phantom.jpg" alt="" loading="lazy"></a>
@@ -197,7 +212,7 @@
   </section>
 
 </main>
-<footer class="site-footer">
+<footer class="site-footer" id="contact">
   <div class="wrap footer-inner">
     <div class="footer-id">
       <a class="footer-name" href="index.html">Sachin Giri</a>
