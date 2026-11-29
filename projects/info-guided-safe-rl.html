@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Information-guided safe RL for drone gas source localization | Sachin Giri</title>
+<meta name="description" content="Classical information-seeking planners get stuck when they act on a wrong early estimate of the source, a failure we call Gramian bias. We wrap an empirical observability Gramian (EMGR) planner inside a Soft Actor-Critic policy, and a meta-supervisor blends the two based on how reliable the estimate is.">
+<meta property="og:title" content="Information-guided safe RL for drone gas source localization | Sachin Giri">
+<meta property="og:description" content="Classical information-seeking planners get stuck when they act on a wrong early estimate of the source, a failure we call Gramian bias. We wrap an empirical observability Gramian (EMGR) planner inside a Soft Actor-Critic policy, and a meta-supervisor blends the two based on how reliable the estimate is.">
+<link rel="icon" href="../assets/profile.jpg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main class="wrap">
+<a class="back" href="../index.html">← All projects</a>
+<article class="project">
+  <h1>Information-Guided Safe Reinforcement Learning for Autonomous Gas Source Localization using sUAS</h1>
+  <p class="meta"><b>Sachin Giri</b>, Thomas Zhao, Matthew Huynh, YangQuan Chen<br>arXiv:2609.05569, 2026</p>
+  <nav class="buttons">
+    <a href="https://arxiv.org/abs/2609.05569">Paper</a>
+    <a href="https://github.com/sachingirime/Info-guided-safe-RL">Code</a>
+    <a href="https://www.kaggle.com/models/sachingiri348/info-guided-safe-rl">Models</a>
+    <a href="https://youtu.be/etPAydxxQGs">Video</a>
+  </nav>
+  <figure><img src="../assets/projects/info-guided.gif" alt="Information-guided safe RL for drone gas source localization"><figcaption>The Stage 3 agent tracks a drifting methane source through a turbulent 3D plume while the safety layer keeps it clear of obstacles.</figcaption></figure>
+  <h2>Overview</h2>
+  <p>Classical information-seeking planners get stuck when they act on a wrong early estimate of the source, a failure we call Gramian bias. We wrap an empirical observability Gramian (EMGR) planner inside a Soft Actor-Critic policy, and a meta-supervisor blends the two based on how reliable the estimate is.</p>
+  <p>A robust control barrier function guarantees collision-free flight, and everything is trained in a GPU-accelerated 3D plume simulator built on NVIDIA Warp.</p>
+  <h2>Key results</h2>
+  <div class="result">
+    <div><b>78.6%</b><span>success on mobile sources (vs ~30% baselines)</span></div>
+    <div><b>&lt;300</b><span>steps to reach the source</span></div>
+    <div><b>0</b><span>safety violations</span></div>
+  </div>
+  <figure><img src="../assets/projects/info-guided-results.jpg" alt="" loading="lazy"><figcaption>Median distance to source: the RL agents get within 5 m in under 300 steps, while the baselines stall above 20 m.</figcaption></figure>
+  <h2>Cite</h2>
+  <pre>@misc{giri2026infoguided,
+  title         = {Information-Guided Safe Reinforcement Learning for Autonomous Gas Source Localization using sUAS},
+  author        = {Giri, Sachin and Zhao, Thomas and Huynh, Matthew and Chen, YangQuan},
+  year          = {2026},
+  eprint        = {2609.05569},
+  archivePrefix = {arXiv}
+}</pre>
+</article>
+</main>
+<footer class="wrap">© 2026 Sachin Giri</footer>
+</body>
+</html>

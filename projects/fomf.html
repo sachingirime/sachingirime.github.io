@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fractional-order matched filters for methane plumes | Sachin Giri</title>
+<meta name="description" content="Classical matched filters assume Gaussian background noise, but real hyperspectral backgrounds are heavy-tailed. We move the matched filter into the fractional Fourier domain, whose optimal order adapts to the data.">
+<meta property="og:title" content="Fractional-order matched filters for methane plumes | Sachin Giri">
+<meta property="og:description" content="Classical matched filters assume Gaussian background noise, but real hyperspectral backgrounds are heavy-tailed. We move the matched filter into the fractional Fourier domain, whose optimal order adapts to the data.">
+<link rel="icon" href="../assets/profile.jpg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main class="wrap">
+<a class="back" href="../index.html">← All projects</a>
+<article class="project">
+  <h1>Optimal Methane Plume Extraction of Hyperspectral Imagery Using Fractional Order Matched Filter</h1>
+  <p class="meta">Rafal Krzysiak*, <b>Sachin Giri*</b>, YangQuan Chen<br>IFAC Conference on Fractional Differentiation and its Applications (ICFDA), IFAC-PapersOnLine, 2025 · *equal contribution</p>
+  <nav class="buttons">
+    <a href="https://doi.org/10.1016/j.ifacol.2026.01.020">Paper</a>
+    <a href="https://github.com/sachingirime/methane-fomf">Code</a>
+    <a href="https://doi.org/10.5281/zenodo.7863343">Data</a>
+  </nav>
+  <figure><img src="../assets/projects/fomf.jpg" alt="Fractional-order matched filters for methane plumes"><figcaption>Detection maps on two AVIRIS-NG plumes: Mag1c, ISTA, FOMF and NMW-FOMF.</figcaption></figure>
+  <h2>Overview</h2>
+  <p>Classical matched filters assume Gaussian background noise, but real hyperspectral backgrounds are heavy-tailed. We move the matched filter into the fractional Fourier domain, whose optimal order adapts to the data.</p>
+  <p>NMW-FOMF adds a nonlinear soft-clipping step that further suppresses outliers.</p>
+  <h2>Key results</h2>
+  <div class="result">
+    <div><b>0.64</b><span>ROC AUC, NMW-FOMF (vs 0.58 ISTA)</span></div>
+    <div><b>0.62</b><span>ROC AUC, FOMF</span></div>
+    <div><b>γ* = 1.70</b><span>optimal fractional order</span></div>
+  </div>
+
+  <h2>Cite</h2>
+  <pre>@article{krzysiak2025fomf,
+  title   = {Optimal Methane Plume Extraction of Hyperspectral Imagery Using Fractional Order Matched Filter},
+  author  = {Krzysiak, Rafal and Giri, Sachin and Chen, YangQuan},
+  journal = {IFAC-PapersOnLine},
+  volume  = {59},
+  number  = {37},
+  pages   = {115--120},
+  year    = {2025},
+  doi     = {10.1016/j.ifacol.2026.01.020}
+}</pre>
+</article>
+</main>
+<footer class="wrap">© 2026 Sachin Giri</footer>
+</body>
+</html>

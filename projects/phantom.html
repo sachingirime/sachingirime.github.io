@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PHANTOM: Physics-informed Transformer-GAN for methane plume detection | Sachin Giri</title>
+<meta name="description" content="PHANTOM segments methane plumes in AVIRIS-NG hyperspectral imagery. A compact U-Net generator with a Transformer bottleneck captures both local plume structure and global scene context.">
+<meta property="og:title" content="PHANTOM: Physics-informed Transformer-GAN for methane plume detection | Sachin Giri">
+<meta property="og:description" content="PHANTOM segments methane plumes in AVIRIS-NG hyperspectral imagery. A compact U-Net generator with a Transformer bottleneck captures both local plume structure and global scene context.">
+<link rel="icon" href="../assets/profile.jpg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main class="wrap">
+<a class="back" href="../index.html">← All projects</a>
+<article class="project">
+  <h1>PHANTOM: Physics-Informed Hyperspectral Adversarial Network for Transformer-Optimized Methane Detection</h1>
+  <p class="meta"><b>Sachin Giri</b>, Derek Hollenbeck, Rafal Krzysiak, YangQuan Chen, Wan Du<br>IEEE Transactions on Geoscience and Remote Sensing, 2026</p>
+  <nav class="buttons">
+    <a href="https://doi.org/10.1109/TGRS.2026.3741902">Paper</a>
+    <a href="https://github.com/sachingirime/phantom-methane">Code</a>
+    <a href="https://huggingface.co/girisachin248/phantom-methane">Model</a>
+    <a href="https://colab.research.google.com/drive/1COOFV7Re-6FLPMktRTrAA9vpjmy2Q05V?usp=sharing">Colab</a>
+  </nav>
+  <figure><img src="../assets/projects/phantom-arch.jpg" alt="PHANTOM: Physics-informed Transformer-GAN for methane plume detection"><figcaption>PHANTOM architecture: a U-Net generator with a Transformer bottleneck, trained adversarially with physics-based losses.</figcaption></figure>
+  <h2>Overview</h2>
+  <p>PHANTOM segments methane plumes in AVIRIS-NG hyperspectral imagery. A compact U-Net generator with a Transformer bottleneck captures both local plume structure and global scene context.</p>
+  <p>Physics-informed losses (Beer–Lambert absorption and reaction–diffusion consistency) keep predictions physically plausible, so the model separates plumes from roads, clouds and other look-alikes.</p>
+  <h2>Key results</h2>
+  <div class="result">
+    <div><b>87.1%</b><span>F1 on weak plumes (vs 47.6% HyperSTARCOP)</span></div>
+    <div><b>7.3%</b><span>tile false-positive rate (vs 43.7%)</span></div>
+    <div><b>0.96M</b><span>parameters, 7× smaller</span></div>
+  </div>
+  <figure><img src="../assets/projects/phantom.jpg" alt="" loading="lazy"><figcaption>Grad-CAM: the Transformer bottleneck suppresses roads the encoder attends to, and stays on the plume next to a cloud.</figcaption></figure>
+  <h2>Cite</h2>
+  <pre>@article{giri2026phantom,
+  title   = {PHANTOM: Physics-Informed Hyperspectral Adversarial Network for Transformer-Optimized Methane Detection},
+  author  = {Giri, Sachin and Hollenbeck, Derek and Krzysiak, Rafal and Chen, YangQuan and Du, Wan},
+  journal = {IEEE Transactions on Geoscience and Remote Sensing},
+  volume  = {64},
+  year    = {2026},
+  doi     = {10.1109/TGRS.2026.3741902}
+}</pre>
+</article>
+</main>
+<footer class="wrap">© 2026 Sachin Giri</footer>
+</body>
+</html>
