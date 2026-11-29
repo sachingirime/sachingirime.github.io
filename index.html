@@ -12,11 +12,10 @@
 </head>
 <body>
 <main class="wrap">
-  <header class="hero">
-    <img src="assets/profile.jpg" alt="Sachin Giri">
-    <div>
+  <header class="intro">
+    <div class="intro-text">
       <h1>Sachin Giri</h1>
-      <p>Ph.D. researcher · Electrical Engineering &amp; Computer Science · UC Merced</p>
+      <p class="role">Ph.D. researcher · Electrical Engineering &amp; Computer Science · UC Merced</p>
       <nav class="links">
         <a href="https://scholar.google.com/citations?user=LrVhPTsAAAAJ&amp;hl=en">Scholar</a>
         <a href="https://github.com/sachingirime">GitHub</a>
@@ -26,13 +25,13 @@
         <a href="https://drive.google.com/file/d/1HUgx8OLh8wwl5r0m33ZaSE_85nR5OcPs/view?usp=sharing">CV</a>
         <a href="mailto:girisachin348@gmail.com">Email</a>
       </nav>
+      <div class="about">
+        <p>I work at the intersection of <strong>autonomous robotics, remote sensing and computer vision</strong>. My research develops intelligent navigation and perception systems for Earth observation, using hyperspectral imaging and autonomous UAVs/UGVs to detect and quantify <strong>greenhouse gas emissions</strong> such as methane in real time.</p>
+        <p class="interests">Interests: physics-informed ML · autonomous navigation &amp; control · safe RL · uncertainty quantification · hyperspectral image processing · ROS 2</p>
+      </div>
     </div>
+    <img class="portrait" src="assets/portrait.jpg" alt="Sachin Giri at IEEE IGARSS 2026">
   </header>
-
-  <section class="about">
-    <p>I work at the intersection of <strong>autonomous robotics, remote sensing and computer vision</strong>. My research develops intelligent navigation and perception systems for Earth observation, using hyperspectral imaging and autonomous UAVs/UGVs to detect and quantify <strong>greenhouse gas emissions</strong> such as methane in real time.</p>
-    <p>Interests: physics-informed ML · autonomous navigation &amp; control · safe RL · uncertainty quantification · hyperspectral image processing · ROS 2</p>
-  </section>
 
   <h2>Current research</h2>
   <section>
@@ -41,9 +40,13 @@
       <img src="assets/current/ugv.jpg" alt="Omnidirectional gas-sensing UGV">
     </div>
     <div class="feature-text">
-      <h3>Heterogeneous UAV–UGV gas source localization <span class="tag">Ongoing</span></h3>
-      <p>Taking my information-guided planning and safe RL from simulation to real robots. The UAV searches wide areas for the plume, and the UGV moves in for close-range localization and follow-up measurements.</p>
-      <p class="note">Both platforms are assembled, and flight and gas-sensing experiments are next. UAV co-designed with <a href="https://mattahuynh.com/projects/uav-gas-sensing.html">Matthew Huynh</a>.</p>
+      <h3>Learning where to sense: from one robot to a UAV–UGV team <span class="tag">Ongoing</span></h3>
+      <p>My dissertation work takes information-guided source seeking from simulation to the field, along two directions:</p>
+      <ul class="thrusts">
+        <li><b>Learning where the information is.</b> Estimation and control act as one loop. A learned policy uses wind and other cues to pick moves that sharpen the robot's belief about the source, even when readings are sparse or the plume is lost.</li>
+        <li><b>Heterogeneous teaming.</b> A long-range aerial sensor and a ground robot share one belief. The UAV finds the plume from above and guides the UGV in to confirm the source up close.</li>
+      </ul>
+      <p class="note">Both platforms are built, and team field trials with controlled releases are next. UAV co-designed with <a href="https://mattahuynh.com/projects/uav-gas-sensing.html">Matthew Huynh</a>.</p>
     </div>
   </section>
 

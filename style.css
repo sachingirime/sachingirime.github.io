@@ -122,3 +122,18 @@ footer.wrap { color: var(--muted); font-size: 0.85rem; padding-top: 64px; paddin
 .honors li:last-child { border-bottom: 0; }
 .honors li span:last-child { color: var(--muted); white-space: nowrap; }
 .honors b { font-weight: 600; }
+
+/* ---------- intro with portrait ---------- */
+.intro { display: grid; grid-template-columns: 1fr 260px; gap: 48px; align-items: center; padding: 72px 0 16px; }
+.intro h1 { font-size: 2.2rem; font-weight: 650; letter-spacing: -0.02em; }
+.intro .role { color: var(--muted); margin-top: 2px; }
+.intro .about { margin-top: 22px; padding: 0; }
+.intro .interests { color: var(--muted); font-size: 0.95rem; }
+.portrait { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 15%; border-radius: 14px; border: 1px solid var(--line); }
+@media (max-width: 760px) {
+  .intro { grid-template-columns: 1fr; gap: 24px; padding-top: 40px; }
+  .portrait { order: -1; width: 200px; }
+}
+.thrusts { margin: 10px 0 4px; padding-left: 18px; }
+.thrusts li { margin-bottom: 8px; }
+.thrusts b { font-weight: 600; }
