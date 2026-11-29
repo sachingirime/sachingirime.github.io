@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>eVTOL air-taxi routing and simulation for Northern California | Sachin Giri</title>
+<meta name="description" content="An Advanced Air Mobility study for the CITRIS Aviation Prize: a simulated eVTOL air-taxi network connecting UC campuses and regional airports across Northern California.">
+<meta property="og:title" content="eVTOL air-taxi routing and simulation for Northern California | Sachin Giri">
+<meta property="og:description" content="An Advanced Air Mobility study for the CITRIS Aviation Prize: a simulated eVTOL air-taxi network connecting UC campuses and regional airports across Northern California.">
+<link rel="icon" href="../assets/profile.jpg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main class="wrap">
+<a class="back" href="../index.html">← All projects</a>
+<article class="project">
+  <h1>Merced Airlink Nexus: eVTOL Routing &amp; Simulation System</h1>
+  <p class="meta">Matthew Huynh (team lead), <b>Sachin Giri (graduate member)</b><br>2026 CITRIS Aviation Prize · UC Merced team</p>
+  <nav class="buttons">
+    <a href="https://github.com/matta-h/CITRIS_Aviation_Comp">Code</a>
+    <a href="https://mattahuynh.com/projects/citris.html">Project write-up</a>
+  </nav>
+  <figure><img src="../assets/projects/citris-sim.jpg" alt="eVTOL air-taxi routing and simulation for Northern California"><figcaption>The fleet simulator: aircraft and battery state, routes and hazards on the map, flight details and the simulation timeline.</figcaption></figure>
+  <h2>Overview</h2>
+  <p>An Advanced Air Mobility study for the CITRIS Aviation Prize: a simulated eVTOL air-taxi network connecting UC campuses and regional airports across Northern California.</p>
+  <p>Routes are planned on a weighted graph with Dijkstra search. Unsafe weather, restricted airspace and battery range remove routes outright, while caution weather and population exposure only raise their cost. A FastAPI backend and a React/Leaflet interface simulate a full operating day.</p>
+  <h2>Key results</h2>
+  <div class="result">
+    <div><b>388</b><span>flights per simulated day (three-pad network)</span></div>
+    <div><b>906</b><span>passengers per day</span></div>
+    <div><b>$31.64</b><span>break-even ticket price</span></div>
+  </div>
+  <figure><img src="../assets/projects/citris-layers.gif" alt="" loading="lazy"><figcaption>Route evaluation draws on map, terrain and airspace layers. Results above are modeled under the proposal&#x27;s operating assumptions.</figcaption></figure>
+  <figure><img src="../assets/projects/citris-statemachine.jpg" alt="" loading="lazy"><figcaption>Operational state machine: pre-flight checks, enroute contingencies, diversion, emergency response, landing and recovery.</figcaption></figure>
+
+</article>
+</main>
+<footer class="wrap">© 2026 Sachin Giri</footer>
+</body>
+</html>
