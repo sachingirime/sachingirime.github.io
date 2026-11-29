@@ -230,3 +230,11 @@ h2::before { content: ""; width: 18px; height: 2px; border-radius: 2px; backgrou
   .card .thumb, .card .thumb img, .portrait, .feature img, .result div { transition: none; }
 }
 .paper-title { font-size: 1rem; font-style: italic; color: var(--muted); margin-top: 8px; line-height: 1.45; }
+
+/* ---------- travel gallery ---------- */
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 16px; }
+.gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; display: block;
+  transition: transform 0.4s ease, box-shadow 0.4s ease; }
+.gallery img:hover { transform: translateY(-3px) scale(1.02); box-shadow: var(--shadow); }
+@media (max-width: 560px) { .gallery { grid-template-columns: repeat(2, 1fr); } }
+@media (prefers-reduced-motion: reduce) { .gallery img { transition: none; } }
