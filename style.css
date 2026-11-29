@@ -237,3 +237,24 @@ h2::before { content: ""; width: 18px; height: 2px; border-radius: 2px; backgrou
 .gallery img:hover { transform: translateY(-3px) scale(1.02); box-shadow: var(--shadow); }
 @media (max-width: 560px) { .gallery { grid-template-columns: repeat(2, 1fr); } }
 @media (prefers-reduced-motion: reduce) { .gallery img { transition: none; } }
+
+/* ---------- organized intro & research boxes ---------- */
+.intro .lead { font-size: 1.05rem; }
+.boxes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 16px 0 14px; }
+.boxes.two { grid-template-columns: 1fr 1fr; margin: 14px 0 12px; }
+.box {
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px;
+  display: flex; flex-direction: column; gap: 4px; transition: border-color 0.25s ease, transform 0.25s ease;
+}
+.box:hover { border-color: var(--accent); transform: translateY(-2px); }
+.box small { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); }
+.box b { font-size: 0.93rem; font-weight: 600; color: var(--text); }
+.box span { font-size: 0.86rem; line-height: 1.5; color: var(--muted); }
+.box span strong { color: var(--text); font-weight: 600; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.tags span { font-size: 0.78rem; padding: 3px 10px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); color: var(--muted); }
+.intro .closing { font-size: 0.92rem; color: var(--muted); }
+.feature-text { max-width: none; }
+@media (max-width: 860px) { .boxes { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .boxes.two { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .box { transition: none; } }

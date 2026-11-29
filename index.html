@@ -31,9 +31,16 @@
         <a href="mailto:girisachin348@gmail.com">Email</a>
       </nav>
       <div class="about">
-        <p>I work at the intersection of <strong>autonomous robotics, remote sensing and computer vision</strong>. My research develops intelligent navigation and perception systems for Earth observation, using hyperspectral imaging and autonomous UAVs/UGVs to detect and quantify <strong>greenhouse gas emissions</strong> such as methane. I enjoy mathematics, problem solving and critical analysis.</p>
-        <p><a href="mailto:girisachin348@gmail.com">Reach out</a> if you think we can create impactful projects together.</p>
-        <p class="interests">Interests: physics-informed ML · autonomous navigation &amp; control · safe RL · uncertainty quantification · hyperspectral image processing · ROS 2</p>
+        <p class="lead">I work at the intersection of <strong>autonomous robotics, remote sensing and computer vision</strong>, building intelligent navigation and perception systems for Earth observation.</p>
+        <div class="boxes">
+          <div class="box"><b>Remote sensing</b><span>Hyperspectral imaging to detect and quantify greenhouse gas emissions such as methane.</span></div>
+          <div class="box"><b>Autonomous robotics</b><span>UAVs and UGVs that navigate to and localize emission sources.</span></div>
+          <div class="box"><b>Computer vision &amp; ML</b><span>Physics-informed, uncertainty-aware models for environmental monitoring.</span></div>
+        </div>
+        <div class="tags">
+          <span>Physics-informed ML</span><span>Navigation &amp; control</span><span>Safe RL</span><span>Uncertainty quantification</span><span>Hyperspectral imaging</span><span>ROS 2</span>
+        </div>
+        <p class="closing">I enjoy mathematics, problem solving and critical analysis. <a href="mailto:girisachin348@gmail.com">Reach out</a> if you think we can create impactful projects together.</p>
       </div>
     </div>
     <img class="portrait" src="assets/portrait.jpg" alt="Sachin Giri at IEEE IGARSS 2026">
@@ -55,11 +62,11 @@
     </div>
     <div class="feature-text">
       <h3>Information-guided mobile sensing for methane source localization and quantification <span class="tag">Ongoing</span></h3>
-      <p>My dissertation work takes uncertainty-aware, information-guided source seeking from simulation to the field, along two directions:</p>
-      <ul class="thrusts">
-        <li><b>Learning for high-information regions.</b> Physics-informed models of wind and plume dispersion are refined with field data in a sim-to-real loop. In a <b>dual-control loop</b>, estimation and control act as one: every move both pursues the source and reduces uncertainty about it. A policy trained on these models makes those uncertainty-aware moves, then runs on the robots for autonomous detection and localization.</li>
-        <li><b>Heterogeneous teaming.</b> A long-range aerial sensor and a ground robot share one belief. The UAV finds the plume from above and guides the UGV in to confirm the source up close.</li>
-      </ul>
+      <p>My dissertation takes uncertainty-aware, information-guided source seeking from simulation to the field.</p>
+      <div class="boxes two">
+        <div class="box"><small>Proposed Work I</small><b>Learning for high-information regions</b><span>Physics-informed wind and plume models, refined with field data in a sim-to-real loop. In a <strong>dual-control loop</strong>, each uncertainty-aware move both pursues the source and reduces uncertainty about it, and the trained policy runs on the robots.</span></div>
+        <div class="box"><small>Proposed Work II</small><b>Heterogeneous teaming</b><span>A UAV and a UGV share one belief about the source. The UAV finds the plume from above and guides the UGV in to confirm it up close.</span></div>
+      </div>
       <p class="note">Both platforms are built, and team field trials with controlled releases are next.</p>
     </div>
   </section>
