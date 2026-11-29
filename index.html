@@ -10,10 +10,8 @@
 <link rel="icon" href="assets/profile.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<script>document.documentElement.classList.add("js");</script>
-<script defer src="site.js"></script>
 </head>
 <body id="top">
 <main class="wrap">
@@ -71,63 +69,118 @@
     </div>
   </section>
 
-  <h2>Publications &amp; projects</h2>
-  <section class="grid">
-    <a class="card" href="projects/phantom.html">
-      <div class="thumb"><img src="assets/pubs/phantom.jpg" alt="PHANTOM: Physics-informed Transformer-GAN for methane plume detection" loading="lazy"></div>
-      <h3>PHANTOM: Physics-informed Transformer-GAN for methane plume detection</h3>
-      <div class="venue">IEEE TGRS 2026</div>
-    </a>
-    <a class="card" href="projects/info-guided-safe-rl.html">
-      <div class="thumb"><img src="assets/pubs/info-guided-safe-rl.gif" alt="Information-guided safe RL for drone gas source localization" loading="lazy"></div>
-      <h3>Information-guided safe RL for drone gas source localization</h3>
-      <div class="venue">arXiv 2026</div>
-    </a>
-    <a class="card" href="projects/crossattn-fotv.html">
-      <div class="thumb"><img src="assets/pubs/crossattn-fotv.jpg" alt="Multi-modal methane detection with cross-attention fusion" loading="lazy"></div>
-      <h3>Multi-modal methane detection with cross-attention fusion</h3>
-      <div class="venue">IFAC World Congress 2026</div>
-    </a>
-    <a class="card" href="projects/mc-dropout-uq.html">
-      <div class="thumb"><img src="assets/pubs/mc-dropout-uq.jpg" alt="Uncertainty-aware methane plume segmentation with MC dropout" loading="lazy"></div>
-      <h3>Uncertainty-aware methane plume segmentation with MC dropout</h3>
-      <div class="venue">IEEE IGARSS 2026</div><div class="award">Mikio Takagi Student Prize</div>
-    </a>
-    <a class="card" href="projects/llnl-dsc-2026.html">
-      <div class="thumb"><img src="assets/pubs/llnl.jpg" alt="Explainable agentic AI for 3D CT inspection of printed lattices" loading="lazy"></div>
-      <h3>Explainable agentic AI for 3D CT inspection of printed lattices</h3>
-      <div class="venue">LLNL Data Science Challenge 2026</div>
-    </a>
-    <a class="card" href="projects/physics-informed-diffusion.html">
-      <div class="thumb"><img src="assets/pubs/diffusion.jpg" alt="Physics-informed diffusion with agentic AI for hyperspectral synthesis" loading="lazy"></div>
-      <h3>Physics-informed diffusion with agentic AI for hyperspectral synthesis</h3>
-      <div class="venue">Poster 2026</div>
-    </a>
-    <a class="card" href="projects/ugv-emgr.html">
-      <div class="thumb"><img src="assets/pubs/ugv-emgr.gif" alt="Low-cost UGV that autonomously finds a gas source" loading="lazy"></div>
-      <h3>Low-cost UGV that autonomously finds a gas source</h3>
-      <div class="venue">ICMEE 2025</div>
-    </a>
-    <a class="card" href="projects/fomf.html">
-      <div class="thumb"><img src="assets/pubs/fomf.jpg" alt="Fractional-order matched filters for methane plumes" loading="lazy"></div>
-      <h3>Fractional-order matched filters for methane plumes</h3>
-      <div class="venue">IFAC ICFDA 2025</div>
-    </a>
-    <a class="card" href="projects/aviris-ng-replica.html">
-      <div class="thumb"><img src="assets/pubs/aviris-replica.jpg" alt="Virtual AVIRIS-NG imagery with physics-informed GANs" loading="lazy"></div>
-      <h3>Virtual AVIRIS-NG imagery with physics-informed GANs</h3>
-      <div class="venue">ASME IDETC-CIE 2025</div><div class="award">Best Paper Award in Applications</div>
-    </a>
-    <a class="card" href="projects/emgr-source-seeking.html">
-      <div class="thumb"><img src="assets/pubs/emgr-acc.gif" alt="Which information metric is best for mobile source seeking?" loading="lazy"></div>
-      <h3>Which information metric is best for mobile source seeking?</h3>
-      <div class="venue">ACC 2025</div>
-    </a>
-    <a class="card" href="projects/citris-evtol.html">
-      <div class="thumb"><img src="assets/pubs/citris.jpg" alt="eVTOL air-taxi routing and simulation for Northern California" loading="lazy"></div>
-      <h3>eVTOL air-taxi routing and simulation for Northern California</h3>
-      <div class="venue">CITRIS Aviation Prize 2026</div>
-    </a>
+  <h2>Research &amp; projects</h2>
+  <section class="pubs">
+    <div class="pub">
+      <a class="pub-thumb" href="projects/phantom.html"><img src="assets/pubs/phantom.jpg" alt="" loading="lazy"></a>
+      <div class="pub-text">
+        <a class="pub-title" href="projects/phantom.html">PHANTOM: Physics-Informed Hyperspectral Adversarial Network for Transformer-Optimized Methane Detection</a>
+        <div class="pub-authors"><b>Sachin Giri</b>, Derek Hollenbeck, Rafal Krzysiak, YangQuan Chen, Wan Du</div>
+        <div class="pub-venue">IEEE Transactions on Geoscience and Remote Sensing, 2026</div>
+        <div class="pub-links"><a href="projects/phantom.html">project page</a><a href="https://doi.org/10.1109/TGRS.2026.3741902">paper</a><a href="https://phantomch4.com">platform</a><a href="https://github.com/sachingirime/phantom-methane">code</a><a href="https://huggingface.co/girisachin248/phantom-methane">model</a><a href="https://colab.research.google.com/drive/1COOFV7Re-6FLPMktRTrAA9vpjmy2Q05V?usp=sharing">colab</a></div>
+        <p class="pub-desc">A physics-informed Transformer-GAN that segments methane plumes in AVIRIS-NG imagery and generalizes to NASA&#x27;s spaceborne EMIT, now running as a detection platform.</p>
+      </div>
+    </div>
+    <div class="pub">
+      <a class="pub-thumb" href="projects/info-guided-safe-rl.html"><img src="assets/pubs/info-guided-safe-rl.gif" alt="" loading="lazy"></a>
+      <div class="pub-text">
+        <a class="pub-title" href="projects/info-guided-safe-rl.html">Information-Guided Safe Reinforcement Learning for Autonomous Gas Source Localization using sUAS</a>
+        <div class="pub-authors"><b>Sachin Giri</b>, Thomas Zhao, Matthew Huynh, YangQuan Chen</div>
+        <div class="pub-venue">arXiv:2609.05569, 2026</div>
+        <div class="pub-links"><a href="projects/info-guided-safe-rl.html">project page</a><a href="https://arxiv.org/abs/2609.05569">paper</a><a href="https://github.com/sachingirime/Info-guided-safe-RL">code</a><a href="https://www.kaggle.com/models/sachingiri348/info-guided-safe-rl">models</a><a href="https://youtu.be/etPAydxxQGs">video</a></div>
+        <p class="pub-desc">Blends an observability-Gramian planner with a Soft Actor-Critic policy and a robust control barrier function for safe drone-based gas source localization, trained in a GPU 3D plume simulator.</p>
+      </div>
+    </div>
+    <div class="pub">
+      <a class="pub-thumb" href="projects/crossattn-fotv.html"><img src="assets/pubs/crossattn-fotv.jpg" alt="" loading="lazy"></a>
+      <div class="pub-text">
+        <a class="pub-title" href="projects/crossattn-fotv.html">Multi-Modal Methane Detection and Quantification via Cross-attention Fusion and Physics-Informed Fractional-Order Adversarial Learning</a>
+        <div class="pub-authors"><b>Sachin Giri</b>, YangQuan Chen</div>
+        <div class="pub-venue">23rd IFAC World Congress, 2026</div>
+        <div class="pub-links"><a href="projects/crossattn-fotv.html">project page</a><a href="https://skoge.folk.ntnu.no/prost/proceedings/ifac2026_IFACWC26_preprints/files/3155.pdf">paper</a><a href="https://github.com/sachingirime/methane-crossattn-fotv">code</a><a href="https://huggingface.co/girisachin248/methane-crossattn-fotv">model</a><a href="https://colab.research.google.com/drive/1-SZ2-53LfJfedA0llUpzET4QVIcKc1zn?usp=sharing">colab</a></div>
+        <p class="pub-desc">Fuses airborne AVIRIS-NG and WorldView-3 satellite imagery with cross-attention and physics-informed fractional-order losses, then estimates emission rates.</p>
+      </div>
+    </div>
+    <div class="pub">
+      <a class="pub-thumb" href="projects/mc-dropout-uq.html"><img src="assets/pubs/mc-dropout-uq.jpg" alt="" loading="lazy"></a>
+      <div class="pub-text">
+        <a class="pub-title" href="projects/mc-dropout-uq.html">Beyond Accuracy: A Monte Carlo Dropout Framework for Decomposing Predictive Uncertainty in Multi-Modal Methane Plume Segmentation</a>
+        <div class="pub-authors"><b>Sachin Giri</b>, YangQuan Chen</div>
+        <div class="pub-venue">IEEE International Geoscience and Remote Sensing Symposium (IGARSS), 2026 <span class="award">Mikio Takagi Student Prize</span></div>
+        <div class="pub-links"><a href="projects/mc-dropout-uq.html">project page</a><a href="https://doi.org/10.1109/IGARSS60577.2026.11730678">paper</a><a href="https://github.com/sachingirime/methane-mc-dropout-uq">code</a><a href="https://huggingface.co/girisachin248/methane-mc-dropout-uq">model</a><a href="https://colab.research.google.com/drive/1cKmxbpOJteIUZGVqfd_Q12edce_SR5n5?usp=sharing">colab</a></div>
+        <p class="pub-desc">Decomposes predictive uncertainty with Monte Carlo dropout and uses the epistemic part to reject false-positive &#x27;ghost plumes&#x27;.</p>
+      </div>
+    </div>
+    <div class="pub">
+      <a class="pub-thumb" href="projects/llnl-dsc-2026.html"><img src="assets/pubs/llnl.jpg" alt="" loading="lazy"></a>
+      <div class="pub-text">
+        <a class="pub-title" href="projects/llnl-dsc-2026.html">Trustworthy Explainable Agentic AI for Scientific Workflow in Additive Manufacturing</a>
+        <div class="pub-authors">Anna Nguyen, Lavanya Dalin Annappa, <b>Sachin Giri</b></div>
+        <div class="pub-venue">LLNL 2026 Data Science Challenge: Agentic AI for Materials Science</div>
+        <div class="pub-links"><a href="projects/llnl-dsc-2026.html">project page</a><a href="https://github.com/sachingirime/LLNL-2026-Sevnificant-">code</a><a href="assets/projects/llnl-poster.jpg">poster</a></div>
+        <p class="pub-desc">A multi-agent AI pipeline (MCP tools, skills, subagents) that inspects every strut of a 3D-printed lattice from X-ray CT, with replayable reasoning traces.</p>
+      </div>
+    </div>
+    <div class="pub">
+      <a class="pub-thumb" href="projects/physics-informed-diffusion.html"><img src="assets/pubs/diffusion.jpg" alt="" loading="lazy"></a>
+      <div class="pub-text">
+        <a class="pub-title" href="projects/physics-informed-diffusion.html">Spectra-Aware Physics-Informed Diffusion for Realistic Hyperspectral Remote Sensing Generation</a>
+        <div class="pub-authors"><b>Sachin Giri</b>, Wan Du</div>
+        <div class="pub-venue">Poster, 2026</div>
+        <div class="pub-links"><a href="projects/physics-informed-diffusion.html">project page</a><a href="assets/projects/diffusion-poster.jpg">poster</a><a href="projects/aviris-ng-replica.html">earlier gan version</a></div>
+        <p class="pub-desc">Conditional diffusion with agentic, scene-aware endmember selection to synthesize physically valid AVIRIS-NG SWIR bands from RGB.</p>
+      </div>
+    </div>
+    <div class="pub">
+      <a class="pub-thumb" href="projects/ugv-emgr.html"><img src="assets/pubs/ugv-emgr.gif" alt="" loading="lazy"></a>
+      <div class="pub-text">
+        <a class="pub-title" href="projects/ugv-emgr.html">A Low-Cost Autonomous Diffusing Gas Source Detection System with a UGV and Empirical Observability Gramian</a>
+        <div class="pub-authors"><b>Sachin Giri</b>, Brandon LiWang, Alan Kuang, Derek Hollenbeck, YangQuan Chen</div>
+        <div class="pub-venue">11th International Conference on Mechanical and Electronics Engineering (ICMEE), 2025</div>
+        <div class="pub-links"><a href="projects/ugv-emgr.html">project page</a><a href="https://doi.org/10.1109/ICMEE68468.2025.11749834">paper</a><a href="https://github.com/sachingirime/ugv-emgr-source-seeking">code</a><a href="https://youtu.be/9f1_wOJrBkM">video</a></div>
+        <p class="pub-desc">A low-cost UGV (Raspberry Pi, Pixhawk, GPS, gas sensor) that localizes a gas source in the field using MLE and observability-guided waypoints.</p>
+      </div>
+    </div>
+    <div class="pub">
+      <a class="pub-thumb" href="projects/fomf.html"><img src="assets/pubs/fomf.jpg" alt="" loading="lazy"></a>
+      <div class="pub-text">
+        <a class="pub-title" href="projects/fomf.html">Optimal Methane Plume Extraction of Hyperspectral Imagery Using Fractional Order Matched Filter</a>
+        <div class="pub-authors">Rafal Krzysiak*, <b>Sachin Giri*</b>, YangQuan Chen</div>
+        <div class="pub-venue">IFAC Conference on Fractional Differentiation and its Applications (ICFDA), IFAC-PapersOnLine, 2025 · *equal contribution</div>
+        <div class="pub-links"><a href="projects/fomf.html">project page</a><a href="https://doi.org/10.1016/j.ifacol.2026.01.020">paper</a><a href="https://github.com/sachingirime/methane-fomf">code</a><a href="https://doi.org/10.5281/zenodo.7863343">data</a></div>
+        <p class="pub-desc">Matched filtering in the fractional Fourier domain to handle heavy-tailed hyperspectral backgrounds in methane plume detection.</p>
+      </div>
+    </div>
+    <div class="pub">
+      <a class="pub-thumb" href="projects/aviris-ng-replica.html"><img src="assets/pubs/aviris-replica.jpg" alt="" loading="lazy"></a>
+      <div class="pub-text">
+        <a class="pub-title" href="projects/aviris-ng-replica.html">AVIRIS-NG-like Smart Virtual Remote Sensing via Spectra-Aware Physics Informed GANs</a>
+        <div class="pub-authors"><b>Sachin Giri</b>, Rafal Krzysiak, Derek Hollenbeck, YangQuan Chen</div>
+        <div class="pub-venue">ASME International Design Engineering Technical Conferences (IDETC-CIE), 2025 <span class="award">Best Paper Award in Applications</span></div>
+        <div class="pub-links"><a href="projects/aviris-ng-replica.html">project page</a><a href="https://doi.org/10.1115/DETC2025-168671">paper</a><a href="https://github.com/sachingirime/aviris-ng-virtual-replica">code</a><a href="https://huggingface.co/girisachin248/aviris-ng-virtual-replica">model</a><a href="https://doi.org/10.5061/dryad.msbcc2gbt">data</a></div>
+        <p class="pub-desc">A spectra-aware, physics-informed GAN that synthesizes AVIRIS-NG-like imagery from RGB, released with an open 8-band dataset.</p>
+      </div>
+    </div>
+    <div class="pub">
+      <a class="pub-thumb" href="projects/emgr-source-seeking.html"><img src="assets/pubs/emgr-acc.gif" alt="" loading="lazy"></a>
+      <div class="pub-text">
+        <a class="pub-title" href="projects/emgr-source-seeking.html">Which information metric is the best, CRLB, FIM or EMGR for optimal mobile sensing of a diffusing source?</a>
+        <div class="pub-authors"><b>Sachin Giri</b>, Derek Hollenbeck, YangQuan Chen</div>
+        <div class="pub-venue">American Control Conference (ACC), 2025</div>
+        <div class="pub-links"><a href="projects/emgr-source-seeking.html">project page</a><a href="https://doi.org/10.23919/ACC63710.2025.11107839">paper</a><a href="https://github.com/sachingirime/emgr-source-seeking">code</a></div>
+        <p class="pub-desc">Connects CRLB, Fisher information and the empirical observability Gramian, and shows Gramian-guided mobile sensing localizes a source most reliably.</p>
+      </div>
+    </div>
+    <div class="pub">
+      <a class="pub-thumb" href="projects/citris-evtol.html"><img src="assets/pubs/citris.jpg" alt="" loading="lazy"></a>
+      <div class="pub-text">
+        <a class="pub-title" href="projects/citris-evtol.html">Merced Airlink Nexus: eVTOL Routing &amp; Simulation System</a>
+        <div class="pub-authors"><b>Sachin Giri (graduate member)</b></div>
+        <div class="pub-venue">2026 CITRIS Aviation Prize · UC Merced team project</div>
+        <div class="pub-links"><a href="projects/citris-evtol.html">project page</a><a href="https://citris-uc.org/research/aviation/2025-2026-citris-aviation-prize/">citris aviation prize</a><a href="https://github.com/matta-h/CITRIS_Aviation_Comp">code</a><a href="https://mattahuynh.com/projects/citris.html">project write-up</a></div>
+        <p class="pub-desc">Weather-, airspace- and range-aware eVTOL routing with a full-day fleet simulation across Northern California.</p>
+      </div>
+    </div>
   </section>
 
   <h2>Beyond research</h2>
