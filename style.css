@@ -110,3 +110,15 @@ footer.wrap { color: var(--muted); font-size: 0.85rem; padding-top: 64px; paddin
 .tag { display: inline-block; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase;
        color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: 1px 9px; margin-left: 8px; vertical-align: 2px; }
 @media (max-width: 560px) { .feature { grid-template-columns: 1fr; } }
+
+/* ---------- awards ---------- */
+.award { font-size: 0.82rem; font-weight: 600; color: #b7791f; margin-top: 4px; }
+.award::before { content: "★ "; }
+.project .award { font-size: 0.9rem; margin-top: 8px; }
+@media (prefers-color-scheme: dark) { .award { color: #f6c453; } }
+
+.honors { list-style: none; padding: 0; max-width: 820px; }
+.honors li { display: flex; justify-content: space-between; gap: 24px; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.honors li:last-child { border-bottom: 0; }
+.honors li span:last-child { color: var(--muted); white-space: nowrap; }
+.honors b { font-weight: 600; }
